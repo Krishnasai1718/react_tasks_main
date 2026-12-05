@@ -1,5 +1,4 @@
 import React from 'react'
-import ReactDOM from 'react-dom/client'
 import Navbar from "./task2Components/Navbar";
 import Banner from "./task2Components/Banner";
 import Categories from "./task2Components/Categories";
