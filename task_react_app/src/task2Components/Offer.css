@@ -1,0 +1,94 @@
+.offers {
+  width: 70%;
+  margin: 40px auto 30px;
+  padding: 30px 25px;
+  background: #382b22;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.offer-label {
+  color: #ff7950;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.offer-content h2 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+
+.offer-content p {
+  color: #d4c6b9;
+  font-size: 11px;
+  margin: 0 0 14px;
+}
+
+.offer-btn {
+  background: transparent;
+  color: #ff9b75;
+  border: 1px dashed #ff9b75;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.offer-btn:hover {
+  background: #ff7950;
+  color: white;
+}
+
+.offer-emoji {
+  width: 85px;
+  height: 85px;
+  min-width: 85px;
+  border-radius: 50%;
+  background: #ff704d;
+  border: 3px solid #ff9678;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transform: rotate(10deg);
+}
+.offer-emoji h2 {
+  font-size: 23px;
+  margin: 0;
+}
+.offer-emoji span {
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+  .offers {
+    width: 90%;
+    padding: 22px 15px;
+  }
+  .offer-content h2 {
+    font-size: 19px;
+  }
+  .offer-emoji {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+  }
+  .offer-emoji h2 {
+    font-size: 19px;
+  }
+}
